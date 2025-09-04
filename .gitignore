@@ -1,0 +1,9 @@
+# cobol compiled files
+*.o
+
+# cobol accountsystem program
+accountsystem
+
+.coverage
+
+.venv

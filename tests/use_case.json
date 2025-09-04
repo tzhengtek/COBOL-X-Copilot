@@ -1,0 +1,213 @@
+[
+    {
+        "name": "view_balance_and_exit",
+        "inputs": [
+            "1",
+            "4"
+        ]
+    },
+    {
+        "name": "credit_100_and_view_balance",
+        "inputs": [
+            "2",
+            "100",
+            "1",
+            "4"
+        ]
+    },
+    {
+        "name": "credit_zero_amount",
+        "inputs": [
+            "2",
+            "0",
+            "1",
+            "4"
+        ]
+    },
+    {
+        "name": "debit_50_and_view_balance",
+        "inputs": [
+            "3",
+            "50",
+            "1",
+            "4"
+        ]
+    },
+    {
+        "name": "debit_too_much",
+        "inputs": [
+            "3",
+            "2000",
+            "4"
+        ]
+    },
+    {
+        "name": "debit_zero_amount",
+        "inputs": [
+            "3",
+            "0",
+            "1",
+            "4"
+        ]
+    },
+    {
+        "name": "invalid_choice_then_exit",
+        "inputs": [
+            "9",
+            "4"
+        ]
+    },
+    {
+        "name": "credit_negative_amount",
+        "inputs": [
+            "2",
+            "-10",
+            "4"
+        ]
+    },
+    {
+        "name": "debit_negative_amount",
+        "inputs": [
+            "3",
+            "-20",
+            "4"
+        ]
+    },
+    {
+        "name": "credit_invalid_input",
+        "inputs": [
+            "2",
+            "abc",
+            "4"
+        ]
+    },
+    {
+        "name": "debit_invalid_input",
+        "inputs": [
+            "3",
+            "xyz",
+            "4"
+        ]
+    },
+    {
+        "name": "multiple_operations",
+        "inputs": [
+            "2",
+            "200",
+            "3",
+            "50",
+            "1",
+            "4"
+        ]
+    },
+    {
+        "name": "credit_invalid_then_valid",
+        "inputs": [
+            "2",
+            "abc",
+            "2",
+            "300",
+            "1",
+            "4"
+        ]
+    },
+    {
+        "name": "debit_invalid_then_valid",
+        "inputs": [
+            "3",
+            "xyz",
+            "3",
+            "75",
+            "1",
+            "4"
+        ]
+    },
+    {
+        "name": "multiple_invalid_choices",
+        "inputs": [
+            "10",
+            "2",
+            "-20",
+            "3",
+            "abc",
+            "1",
+            "4"
+        ]
+    },
+    {
+        "name": "sequence_of_credits_and_debits",
+        "inputs": [
+            "2",
+            "100",
+            "3",
+            "50",
+            "2",
+            "200",
+            "3",
+            "25",
+            "1",
+            "4"
+        ]
+    },
+    {
+        "name": "check_balance_after_multiple_transactions",
+        "inputs": [
+            "2",
+            "500",
+            "3",
+            "100",
+            "1",
+            "2",
+            "50",
+            "1",
+            "4"
+        ]
+    },
+    {
+        "name": "rapid_invalid_inputs",
+        "inputs": [
+            "abc",
+            "-100",
+            "10",
+            "3",
+            "xyz",
+            "1",
+            "4"
+        ]
+    },
+    {
+        "name": "credit_maximum_amount",
+        "inputs": [
+            "2",
+            "999999.99",
+            "1",
+            "4"
+        ]
+    },
+    {
+        "name": "debit_maximum_amount",
+        "inputs": [
+            "3",
+            "999999.99",
+            "4"
+        ]
+    },
+    {
+        "name": "interleaved_valid_and_invalid_operations",
+        "inputs": [
+            "2",
+            "200",
+            "abc",
+            "3",
+            "-50",
+            "1",
+            "4"
+        ]
+    },
+    {
+        "name": "exit_immediately",
+        "inputs": [
+            "4"
+        ]
+    }
+]
